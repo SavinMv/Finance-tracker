@@ -8,5 +8,8 @@
     "dev:client": "cd client && npm run dev",
     "build:client": "cd client && npm run build"
   },
-  "private": true
+  "private": true,
+  "dependencies": {
+    "cors": "^2.8.6"
+  }
 }
